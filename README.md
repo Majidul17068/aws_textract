@@ -2,7 +2,7 @@
 
 Extract text and tables from PDF documents using Amazon Textract with concurrent processing.
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/87db64c9-f583-43e7-889b-04e33fd72112" />
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/87db64c9-f583-43e7-889b-04e33fd72112" />
 
 ## Features
 
