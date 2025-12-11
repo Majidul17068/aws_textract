@@ -1,7 +1,8 @@
 # AWS Textract PDF Processor
 
 Extract text and tables from PDF documents using Amazon Textract with concurrent processing.
-<img width="1024" height="1024" alt="Gemini_Generated_Image_5hs23n5hs23n5hs2" src="https://github.com/user-attachments/assets/74177970-c44b-4d0e-b8bb-0ed1daf58b2c" />
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/87db64c9-f583-43e7-889b-04e33fd72112" />
 
 ## Features
 
