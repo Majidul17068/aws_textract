@@ -2,6 +2,8 @@
 
 Extract text and tables from PDF documents using Amazon Textract with concurrent processing.
 
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/87db64c9-f583-43e7-889b-04e33fd72112" />
+
 ## Features
 
 - **PDF to Image Conversion** - Converts each PDF page to high-quality PNG (300 DPI)
@@ -11,6 +13,7 @@ Extract text and tables from PDF documents using Amazon Textract with concurrent
   - JSON - Full Textract response with all blocks
   - TXT - Plain text with ASCII-formatted tables
   - HTML - Structured document with styled tables
+
   - Layout HTML - PDF-like visual representation
 
 ## Requirements
